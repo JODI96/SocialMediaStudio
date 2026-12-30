@@ -1,4 +1,4 @@
-# Lernstudio
+# SocialMediaStudio
 
 Hier entstehen die Lernvideos für den Tech-Kanal. Aus einem Drehbuch rendert Blender Bild für Bild ein fertiges Video, das Studio zeigt dabei alles live.
 

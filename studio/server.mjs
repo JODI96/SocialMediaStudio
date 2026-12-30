@@ -1,4 +1,4 @@
-// Lernstudio: Webserver, Schnittstelle fürs UI und Live-Bild.   node studio/server.mjs
+// SocialMediaStudio: Webserver, Schnittstelle fürs UI und Live-Bild.   node studio/server.mjs
 import http from 'node:http';
 import { spawn } from 'node:child_process';
 import path from 'node:path';
@@ -39,4 +39,4 @@ server.on('upgrade', (req, s, kopf) => { const p = new URL(req.url, 'http://x').
     zuschauer.add(c); c.on('close', () => zuschauer.delete(c)); c.send(JSON.stringify({ art: 'stand', stand: ablauf.stand })); if (letztesBild) c.send(letztesBild);
   }); });
 server.on('error', e => { console.error(e.code === 'EADDRINUSE' ? `Das Studio läuft schon: http://localhost:${PORT}` : e.message); process.exit(1); });
-server.listen(PORT, '127.0.0.1', () => { console.log(`Lernstudio: http://localhost:${PORT}`); if (process.argv.includes('--oeffnen')) spawn('cmd', ['/c', 'start', '', `http://localhost:${PORT}`], { windowsHide: true }); });
+server.listen(PORT, '127.0.0.1', () => { console.log(`SocialMediaStudio: http://localhost:${PORT}`); if (process.argv.includes('--oeffnen')) spawn('cmd', ['/c', 'start', '', `http://localhost:${PORT}`], { windowsHide: true }); });

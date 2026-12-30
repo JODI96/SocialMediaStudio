@@ -1,4 +1,4 @@
-# Lernstudio
+# SocialMediaStudio
 
 Macht aus einem Drehbuch ein fertiges Hochkant-Video für TikTok und Reels: Stimme, 3D-Bilder, Untertitel, Klänge und Schnitt. Alles läuft lokal, eine kleine Weboberfläche zeigt jedes Bild live, während es gerendert wird.
 
