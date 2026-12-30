@@ -1,0 +1,371 @@
+{
+ "titel": "Wer gewinnt den KI-Kampf?",
+ "thema": "Nico rät, wer den KI-Kampf gewinnt. Viktor behauptet: Ich. Am Schluss stimmt es.",
+ "art": "kino",
+ "sprache": "de",
+ "format": "hochkant",
+ "fps": 24,
+ "auswahl": 6,
+ "titelbild": 0,
+ "szenen": [
+  {
+   "name": "Die Behauptung",
+   "raum": "arena",
+   "einstellungen": [
+    {
+     "bild": "faust",
+     "wer": "nico",
+     "text": "Viktor! Wer gewinnt den KI-Kampf?",
+     "vorlauf": 0.35,
+     "nachlauf": 0.1,
+     "betont": [
+      "KI-Kampf"
+     ],
+     "klang": [
+      "kampf"
+     ]
+    },
+    {
+     "bild": "loge",
+     "wer": "viktor",
+     "text": "Ich.",
+     "vorlauf": 0.55,
+     "nachlauf": 0.45,
+     "betont": [
+      "Ich"
+     ],
+     "klang": [
+      {
+       "art": "schluck",
+       "bei": 0.12
+      }
+     ]
+    },
+    {
+     "bild": "duo",
+     "wer": "nico",
+     "text": "Du? Du hast nicht mal ein Smartphone!",
+     "vorlauf": 0.1,
+     "nachlauf": 0.1,
+     "betont": [
+      "Smartphone"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      }
+     ]
+    },
+    {
+     "bild": "duo_viktor",
+     "wer": "viktor",
+     "text": "Dann rate.",
+     "vorlauf": 0.3,
+     "nachlauf": 0.2,
+     "betont": [
+      "rate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tipp 1: Amerika",
+   "raum": "arena",
+   "einstellungen": [
+    {
+     "bild": "amerika",
+     "wer": "nico",
+     "text": "Amerika!",
+     "vorlauf": 0.25,
+     "nachlauf": 0.1,
+     "betont": [
+      "Amerika"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      },
+      {
+       "art": "kampf",
+       "laut": 0.22
+      }
+     ]
+    },
+    {
+     "bild": "spalt",
+     "wer": "viktor",
+     "text": "Amerika führt vor China mit 2,7 Prozent. Nächster Versuch.",
+     "sprich": "Amerika führt vor China mit zwei Komma sieben Prozent. Nächster Versuch.",
+     "vorlauf": 0.15,
+     "nachlauf": 0.25,
+     "betont": [
+      "2,7",
+      "Prozent"
+     ],
+     "quelle": "Stanford AI Index 2026 (Stand März 2026)",
+     "klang": [
+      {
+       "art": "zusammenstoss",
+       "bei": 0.5
+      },
+      {
+       "art": "ding",
+       "bei": "2,7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tipp 2: Die Konzerne",
+   "raum": "geld",
+   "einstellungen": [
+    {
+     "bild": "geld_nico",
+     "wer": "nico",
+     "text": "Okay, dann die Tech-Konzerne!",
+     "vorlauf": 0.1,
+     "nachlauf": 0.1,
+     "betont": [
+      "Tech-Konzerne"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      }
+     ]
+    },
+    {
+     "bild": "tuerme",
+     "wer": "viktor",
+     "text": "Die zahlen erst mal fast 500 Milliarden Dollar in neun Monaten.",
+     "sprich": "Die zahlen erst mal fast fünfhundert Milliarden Dollar in neun Monaten.",
+     "vorlauf": 0.2,
+     "nachlauf": 0.4,
+     "betont": [
+      "500",
+      "Milliarden"
+     ],
+     "quelle": "Investitionen Jan-Sep 2026, Al Jazeera",
+     "klang": [
+      {
+       "art": "stapel",
+       "bei": "zahlen",
+       "laut": 0.55
+      }
+     ],
+     "zahl": [
+      {
+       "wert": 497,
+       "nach": " Mrd. $",
+       "von": "zahlen",
+       "bis": "Milliarden",
+       "dazu": "in neun Monaten"
+      }
+     ]
+    },
+    {
+     "bild": "wofuer",
+     "wer": "nico",
+     "text": "Wofür denn?",
+     "vorlauf": 0.1,
+     "nachlauf": 0.1,
+     "betont": [
+      "Wofür"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.1,
+       "laut": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Der Strom",
+   "raum": "strom",
+   "einstellungen": [
+    {
+     "bild": "haeuser",
+     "wer": "viktor",
+     "text": "Zum Beispiel für Rechenzentren. Die grössten brauchen so viel Strom wie zwei Millionen Haushalte.",
+     "vorlauf": 0.2,
+     "nachlauf": 1.0,
+     "betont": [
+      "zwei",
+      "Millionen",
+      "Haushalte"
+     ],
+     "quelle": "Internationale Energieagentur, grösste Anlagen im Bau",
+     "klang": [
+      {
+       "art": "flug",
+       "bei": 0,
+       "laut": 0.55
+      },
+      {
+       "art": "einstecken",
+       "bei": "zwei",
+       "laut": 0.75
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tipp 3: Ich",
+   "raum": "jobs",
+   "einstellungen": [
+    {
+     "bild": "buero",
+     "wer": "nico",
+     "text": "Egal! Die KI macht meine Arbeit. Also gewinne ich!",
+     "vorlauf": 0.15,
+     "nachlauf": 0.1,
+     "betont": [
+      "gewinne",
+      "ich"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      }
+     ]
+    },
+    {
+     "bild": "falltuer",
+     "wer": "viktor",
+     "text": "In solchen Berufen sind die Jungen bei den Jobs schon 19 Prozent im Rückstand.",
+     "sprich": "In solchen Berufen sind die Jungen bei den Jobs schon neunzehn Prozent im Rückstand.",
+     "vorlauf": 0.15,
+     "nachlauf": 0.4,
+     "betont": [
+      "19",
+      "Prozent"
+     ],
+     "quelle": "Stanford, 2026: USA, 22-25 Jahre, ggü. Berufen mit wenig KI",
+     "klang": [
+      {
+       "art": "klappen",
+       "bei": "19",
+       "laut": 0.6
+      }
+     ],
+     "zahl": [
+      {
+       "wert": 19,
+       "vor": "−",
+       "nach": " %",
+       "von": "schon",
+       "bis": "19",
+       "dazu": "Jobs für Junge, im Vergleich"
+      }
+     ]
+    },
+    {
+     "bild": "glueck",
+     "wer": "nico",
+     "text": "Zum Glück bin ich noch da!",
+     "vorlauf": 0.25,
+     "nachlauf": 1.5,
+     "betont": [
+      "Glück"
+     ],
+     "klang": [
+      {
+       "art": "klappe",
+       "nach": "da",
+       "plus": 1.1
+      },
+      {
+       "art": "pfiff",
+       "nach": "da",
+       "plus": 1.58
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Der Stecker",
+   "raum": "werk",
+   "einstellungen": [
+    {
+     "bild": "boden",
+     "wer": "nico",
+     "text": "Okay, ich gebe auf. Warum du?",
+     "vorlauf": 0.7,
+     "nachlauf": 0.15,
+     "betont": [
+      "Warum",
+      "du"
+     ],
+     "klang": [
+      {
+       "art": "plumps",
+       "bei": 0.02
+      }
+     ]
+    },
+    {
+     "bild": "werk",
+     "wer": "viktor",
+     "text": "Alle kämpfen um die KI. Ich verkaufe den Strom.",
+     "vorlauf": 1.5,
+     "nachlauf": 0.5,
+     "betont": [
+      "Ich",
+      "verkaufe",
+      "Strom"
+     ],
+     "klang": [
+      {
+       "art": "flug",
+       "bei": 0
+      }
+     ]
+    },
+    {
+     "bild": "werk_nico",
+     "wer": "nico",
+     "text": "Und wenn du mal keine Lust hast?",
+     "vorlauf": 0.2,
+     "nachlauf": 0.1,
+     "betont": [
+      "keine",
+      "Lust"
+     ]
+    },
+    {
+     "bild": "stecker",
+     "wer": "viktor",
+     "text": "Dann ist Feierabend.",
+     "vorlauf": 0.6,
+     "nachlauf": 1.9,
+     "betont": [
+      "Feierabend"
+     ],
+     "klang": [
+      {
+       "art": "stecker_raus",
+       "nach": "Feierabend",
+       "plus": 0.62
+      },
+      {
+       "art": "schluck",
+       "nach": "Feierabend",
+       "plus": 1.62,
+       "laut": 0.9
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

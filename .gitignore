@@ -1,0 +1,15 @@
+node_modules/
+werkzeuge/
+ton/umgebung/.venv/
+ton/umgebung_vox/.venv/
+ton/modelle/
+__pycache__/
+projekte/*/ton/
+projekte/*/aufnahme/
+projekte/*/export/
+projekte/*/zeitplan.json
+# Fremde Videos, eigene fertige Filme und Kanal-Dateien bleiben lokal
+vorlagen/
+kanal/
+.claude/
+.env*

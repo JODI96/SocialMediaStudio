@@ -1,0 +1,345 @@
+{
+ "titel": "Ein Schloss für alles",
+ "thema": "Banken, Chats und Krypto hängen an derselben Art Verschlüsselung, und die muss ersetzt werden.",
+ "art": "kino",
+ "kulissen": "szenen_schloss",
+ "sprache": "de",
+ "format": "hochkant",
+ "fps": 24,
+ "auswahl": 6,
+ "titelbild": 0,
+ "szenen": [
+  {
+   "name": "Haken",
+   "raum": "himmel",
+   "einstellungen": [
+    {
+     "bild": "haengt",
+     "wer": "sie",
+     "text": "Dein Bankkonto. Deine Chats. Jeder Bitcoin.",
+     "vorlauf": 0.12,
+     "nachlauf": 0.1,
+     "klang": [
+      {
+       "art": "wumms",
+       "nach": "Bankkonto",
+       "plus": 0.14,
+       "laut": 0.6
+      },
+      {
+       "art": "wumms",
+       "nach": "Chats",
+       "plus": 0.14,
+       "laut": 0.5
+      },
+      {
+       "art": "wumms",
+       "nach": "Bitcoin",
+       "plus": 0.14,
+       "laut": 0.7
+      }
+     ]
+    },
+    {
+     "bild": "sorte",
+     "wer": "sie",
+     "text": "Alles hängt an derselben Sorte Schloss.",
+     "vorlauf": 0.1,
+     "nachlauf": 0.2
+    },
+    {
+     "bild": "riss",
+     "wer": "sie",
+     "text": "Und die NSA sagt ihren eigenen Leuten: sofort austauschen.",
+     "vorlauf": 0.15,
+     "nachlauf": 0.5,
+     "sprich": "Und die N S A sagt ihren eigenen Leuten: sofort austauschen.",
+     "quelle": "NSA, 2.12.2026, zitiert nach Breaking Defense",
+     "betont": [
+      "sofort"
+     ],
+     "klang": [
+      {
+       "art": "sirene",
+       "bei": "NSA",
+       "laut": 0.35
+      },
+      {
+       "art": "kaputt",
+       "bei": "sofort",
+       "laut": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Schloss",
+   "raum": "zahlen",
+   "einstellungen": [
+    {
+     "bild": "aufgabe",
+     "wer": "sie",
+     "text": "Das Schloss ist eine Rechenaufgabe. Zwei riesige Zahlen malnehmen: leicht.",
+     "vorlauf": 0.25,
+     "nachlauf": 0.2,
+     "klang": [
+      {
+       "art": "schnapp",
+       "bei": "leicht",
+       "laut": 0.9
+      }
+     ]
+    },
+    {
+     "bild": "rechner",
+     "wer": "sie",
+     "text": "Herausfinden, welche zwei es waren: Da rechnet dein Computer länger, als es das Universum gibt.",
+     "vorlauf": 0.1,
+     "nachlauf": 0.45,
+     "klang": [
+      {
+       "art": "rattern",
+       "bei": "Computer",
+       "laut": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Feind",
+   "raum": "maschine",
+   "einstellungen": [
+    {
+     "bild": "woche",
+     "wer": "sie",
+     "text": "Ein Quantencomputer bräuchte dafür etwa eine Woche.",
+     "vorlauf": 0.25,
+     "nachlauf": 0.15,
+     "quelle": "Berechnung, Gidney 2025 (Maschine noch nicht gebaut)",
+     "klang": [
+      {
+       "art": "wumms",
+       "bei": "Quantencomputer",
+       "laut": 0.9
+      }
+     ]
+    },
+    {
+     "bild": "minuten",
+     "wer": "sie",
+     "text": "Für eine Bitcoin-Wallet laut Google sogar nur neun Minuten.",
+     "vorlauf": 0.1,
+     "nachlauf": 0.4,
+     "sprich": "Für eine Bitcoin-Wallet, laut Google, sogar nur neun Minuten.",
+     "quelle": "Google Quantum AI, März 2026",
+     "betont": [
+      "neun"
+     ],
+     "klang": [
+      {
+       "art": "ding",
+       "bei": "neun",
+       "laut": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Folgen",
+   "raum": "himmel",
+   "einstellungen": [
+    {
+     "bild": "bank",
+     "wer": "sie",
+     "text": "Dann kann sich jeder als deine Bank ausgeben.",
+     "vorlauf": 0.25,
+     "nachlauf": 0.1,
+     "klang": [
+      {
+       "art": "pop",
+       "bei": "Bank",
+       "laut": 0.9
+      }
+     ]
+    },
+    {
+     "bild": "coins",
+     "wer": "sie",
+     "text": "Deine Coins gehören jemand anderem.",
+     "vorlauf": 0.1,
+     "nachlauf": 0.1,
+     "klang": [
+      {
+       "art": "flug",
+       "bei": "gehören",
+       "laut": 0.7
+      }
+     ]
+    },
+    {
+     "bild": "update",
+     "wer": "sie",
+     "text": "Und dein Handy installiert Updates von Fremden.",
+     "vorlauf": 0.1,
+     "nachlauf": 0.45,
+     "klang": [
+      {
+       "art": "strom_aus",
+       "bei": "Fremden",
+       "laut": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Diebe",
+   "raum": "tresor",
+   "einstellungen": [
+    {
+     "bild": "nochnicht",
+     "wer": "sie",
+     "text": "Zum Glück gibt es die Maschine noch nicht. Den Dieben ist das egal.",
+     "vorlauf": 0.25,
+     "nachlauf": 0.15
+    },
+    {
+     "bild": "kopie",
+     "wer": "sie",
+     "text": "Sie kopieren schon heute alles. Verschlüsselt. Und warten.",
+     "vorlauf": 0.1,
+     "nachlauf": 0.55,
+     "klang": [
+      {
+       "art": "schnapp",
+       "bei": "Verschlüsselt",
+       "laut": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Schock",
+   "raum": "auge",
+   "einstellungen": [
+    {
+     "bild": "auge",
+     "wer": "sie",
+     "text": "Und jetzt haben KI-Firmen etwas entdeckt, das manche dieser Schlösser schwächt.",
+     "vorlauf": 0.3,
+     "nachlauf": 0.15,
+     "sprich": "Und jetzt haben K I Firmen etwas entdeckt, das manche dieser Schlösser schwächt.",
+     "quelle": "ONCD, NSA und CISA, 2.12.2026",
+     "klang": [
+      {
+       "art": "tief",
+       "bei": 0,
+       "laut": 0.8
+      },
+      {
+       "art": "kaputt",
+       "bei": "schwächt",
+       "laut": 0.8
+      }
+     ]
+    },
+    {
+     "bild": "niemand",
+     "wer": "sie",
+     "text": "Was genau, sagt niemand.",
+     "vorlauf": 0.1,
+     "nachlauf": 0.6
+    }
+   ]
+  },
+  {
+   "name": "Rennen",
+   "raum": "himmel",
+   "einstellungen": [
+    {
+     "bild": "tausch",
+     "wer": "sie",
+     "text": "Also werden überall die Schlösser getauscht. WhatsApp hat kurz vor Weihnachten angefangen.",
+     "vorlauf": 0.2,
+     "nachlauf": 0.15,
+     "quelle": "Meta Engineering, 21.12.2026",
+     "klang": [
+      {
+       "art": "schnapp",
+       "bei": "getauscht",
+       "laut": 0.8
+      },
+      {
+       "art": "schnapp",
+       "bei": "angefangen",
+       "laut": 0.9
+      }
+     ]
+    },
+    {
+     "bild": "banken",
+     "untertitel_y": 1150,
+     "wer": "sie",
+     "text": "Bei den Banken hat erst jede sechste einen fertigen Plan.",
+     "quelle": "EBA, Herbst 2026, 85 Banken in Europa",
+     "vorlauf": 0.1,
+     "nachlauf": 0.4,
+     "klang": [
+      {
+       "art": "strom_aus",
+       "bei": "Banken",
+       "laut": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pointe",
+   "raum": "riese",
+   "einstellungen": [
+    {
+     "bild": "kopiert",
+     "wer": "sie",
+     "text": "Nur: Was schon kopiert ist, behält das alte.",
+     "vorlauf": 0.2,
+     "nachlauf": 0.25
+    },
+    {
+     "bild": "fremder",
+     "untertitel_y": 1545,
+     "wer": "sie",
+     "text": "In zehn Jahren öffnet also vielleicht jemand deine Nachricht.",
+     "vorlauf": 0.15,
+     "nachlauf": 0.3,
+     "klang": [
+      {
+       "art": "tief",
+       "bei": "öffnet",
+       "laut": 0.8
+      }
+     ]
+    },
+    {
+     "bild": "ok",
+     "wer": "sie",
+     "text": "Mit der teuersten Maschine der Welt.",
+     "vorlauf": 0.3,
+     "nachlauf": 2.2,
+     "klang": [
+      {
+       "art": "pop",
+       "laut": 1.0,
+       "nach": "Welt",
+       "plus": 0.77
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

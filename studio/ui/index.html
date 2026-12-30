@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lernstudio</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/ui/studio.css"></head>
+<body>
+<aside class="leiste">
+  <h1>Lernstudio</h1>
+  <nav id="projekte" aria-label="Projekte"></nav>
+  <button id="neu" class="still">Neues Projekt</button>
+</aside>
+<main>
+  <header class="kopf">
+    <div><h2 id="titel">Projekt wählen</h2><p id="angaben"></p></div>
+    <div class="knoepfe"><button id="oeffnen" class="still" hidden>Ordner öffnen</button><button id="abbrechen" class="still" hidden>Abbrechen</button><button id="machen" disabled>Video aufnehmen</button></div>
+  </header>
+  <section class="arbeit" id="arbeit">
+    <div class="buehne">
+      <div class="wahl" role="tablist"><button role="tab" data-sicht="live">Live</button><button role="tab" data-sicht="video">Fertiges Video</button></div>
+      <div class="rahmen" id="rahmen"><canvas id="live"></canvas><video id="video" controls playsinline hidden></video><p id="leer"></p><span id="rec" hidden>Aufnahme</span></div>
+    </div>
+    <div class="drehbuch"><h3>Drehbuch</h3><div id="drehbuch"></div></div>
+    <div class="ablauf">
+      <h3>Was gerade passiert</h3>
+      <p id="jetzt" aria-live="polite">Bereit</p>
+      <div class="balken"><i id="fuellung"></i></div><p id="zahlen"></p>
+      <ol id="schritte"></ol>
+      <h3>Protokoll</h3><div id="protokoll" tabindex="0"></div>
+    </div>
+  </section>
+  <section class="zeitleiste" id="zeitleiste" aria-label="Zeitleiste"></section>
+</main>
+<dialog id="dialog"><form method="dialog"><h3>Neues Projekt</h3>
+  <label>Titel<input name="titel" required maxlength="80"></label><label>Worum geht es?<textarea name="thema" rows="3"></textarea></label>
+  <p id="dialogfehler" class="fehler"></p><div class="knoepfe"><button type="button" class="still" id="zu">Schliessen</button><button value="ok">Anlegen</button></div></form></dialog>
+<script type="module" src="/ui/studio.js"></script>
+</body></html>

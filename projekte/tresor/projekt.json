@@ -1,0 +1,163 @@
+{
+ "titel": "Sie stehlen, was niemand lesen kann",
+ "thema": "Verschlüsselte Nachrichten werden heute gesammelt, um sie später zu öffnen.",
+ "art": "kino",
+ "kulissen": "szenen_tresor",
+ "sprache": "de",
+ "format": "hochkant",
+ "fps": 24,
+ "auswahl": 6,
+ "titelbild": 0,
+ "szenen": [
+  {
+   "name": "Der Platz",
+   "raum": "platz",
+   "einstellungen": [
+    {
+     "bild": "menge",
+     "wer": "viktor",
+     "text": "Gerade werden Nachrichten gestohlen, die niemand lesen kann.",
+     "vorlauf": 0.15,
+     "nachlauf": 0.25,
+     "betont": [
+      "gestohlen"
+     ],
+     "klang": [
+      {
+       "art": "wumms",
+       "bei": 0,
+       "laut": 0.6
+      },
+      {
+       "art": "flug",
+       "bei": "gestohlen",
+       "laut": 0.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Der Tresor",
+   "raum": "tresor",
+   "einstellungen": [
+    {
+     "bild": "wertlos",
+     "wer": "viktor",
+     "text": "Verschlüsselt. Heute wertlos.",
+     "vorlauf": 0.5,
+     "nachlauf": 0.35,
+     "betont": [
+      "wertlos"
+     ],
+     "klang": [
+      {
+       "art": "schnapp",
+       "bei": 0.42,
+       "laut": 1.0
+      },
+      {
+       "art": "strom_aus",
+       "bei": "wertlos",
+       "laut": 0.6
+      }
+     ]
+    },
+    {
+     "bild": "warten",
+     "wer": "viktor",
+     "text": "Die Diebe warten. Auf eine Maschine, die alte Schlösser öffnet.",
+     "vorlauf": 0.2,
+     "nachlauf": 0.7,
+     "betont": [
+      "Maschine"
+     ],
+     "klang": [
+      {
+       "art": "wumms",
+       "bei": "Maschine",
+       "laut": 0.9
+      },
+      {
+       "art": "ding",
+       "bei": "öffnet",
+       "laut": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Die Warnung",
+   "raum": "platz",
+   "einstellungen": [
+    {
+     "bild": "nsa",
+     "wer": "viktor",
+     "text": "Sogar die NSA warnt davor.",
+     "vorlauf": 0.35,
+     "nachlauf": 0.45,
+     "betont": [
+      "NSA"
+     ],
+     "klang": [
+      {
+       "art": "sirene",
+       "bei": 0,
+       "laut": 0.55
+      }
+     ],
+     "sprich": "Sogar die N S A warnt davor.",
+     "quelle": "NSA, 2.12.2026, zitiert nach Breaking Defense"
+    }
+   ]
+  },
+  {
+   "name": "Der Fremde",
+   "raum": "platz",
+   "einstellungen": [
+    {
+     "bild": "fremder",
+     "untertitel_y": 1545,
+     "wer": "viktor",
+     "text": "Was du heute schreibst, liest vielleicht in zehn Jahren ein Fremder.",
+     "vorlauf": 0.25,
+     "nachlauf": 0.45,
+     "betont": [
+      "Fremder"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12,
+       "laut": 0.6
+      },
+      {
+       "art": "tief",
+       "bei": "liest",
+       "laut": 0.8
+      }
+     ]
+    },
+    {
+     "bild": "ok",
+     "wer": "viktor",
+     "text": "Also schreib wenigstens etwas Interessantes.",
+     "vorlauf": 0.45,
+     "nachlauf": 2.1,
+     "betont": [
+      "Interessantes"
+     ],
+     "klang": [
+      {
+       "art": "pop",
+       "nach": "Interessantes",
+       "plus": 1.14,
+       "laut": 1.0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

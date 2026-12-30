@@ -1,0 +1,16 @@
+{
+  "name": "nico",
+  "beschreibung": "Male voice, about twenty-four years old, natural mid-range voice, energetic and slightly nervous. An overconfident but clueless guy who talks fast, sounds surprised and a little desperate, casual and funny. Native German speaker, clear standard German.",
+  "text": "Alter, warte mal, du hast nicht mal einen Trading-Bot? Ich bin eine gute Woche von meinem ersten Porsche entfernt!",
+  "tempo": 1.04,
+  "seeds": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "gewaehlt": "probe_23.wav",
+  "tonhoehe": 1.0
+}

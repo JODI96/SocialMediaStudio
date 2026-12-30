@@ -1,0 +1,493 @@
+{
+ "titel": "Warum klaut der meine Nachricht?",
+ "thema": "Verschlüsselung als Smoothie: Ein Dieb sammelt heute, was er erst in zehn Jahren öffnen kann. Drin steht: Bin in fünf Minuten da.",
+ "art": "kino",
+ "kulissen": "szenen_smoothie",
+ "sprache": "de",
+ "format": "hochkant",
+ "fps": 24,
+ "auswahl": 6,
+ "titelbild": 0,
+ "szenen": [
+  {
+   "name": "Der Diebstahl",
+   "raum": "kueche",
+   "einstellungen": [
+    {
+     "bild": "klau",
+     "wer": "nico",
+     "text": "Viktor! Der klaut meine Nachricht!",
+     "vorlauf": 0.3,
+     "nachlauf": 0.12,
+     "betont": [
+      "klaut",
+      "Nachricht"
+     ],
+     "klang": [
+      {
+       "art": "schritte",
+       "bei": 0,
+       "laut": 0.7
+      }
+     ]
+    },
+    {
+     "bild": "lass",
+     "wer": "viktor",
+     "text": "Lass ihn. Sie ist verschlüsselt.",
+     "vorlauf": 0.3,
+     "nachlauf": 0.25,
+     "betont": [
+      "verschlüsselt"
+     ],
+     "klang": [
+      {
+       "art": "schluck",
+       "bei": 0.05
+      }
+     ]
+    },
+    {
+     "bild": "heisst",
+     "wer": "nico",
+     "text": "Was heisst das?",
+     "vorlauf": 0.12,
+     "nachlauf": 0.1,
+     "betont": [
+      "heisst"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      }
+     ]
+    },
+    {
+     "bild": "mixer",
+     "wer": "viktor",
+     "text": "Dein Handy macht daraus einen Smoothie.",
+     "vorlauf": 0.25,
+     "nachlauf": 0.55,
+     "betont": [
+      "Smoothie"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      },
+      {
+       "art": "pop",
+       "bei": "macht",
+       "laut": 1.0
+      },
+      {
+       "art": "platsch",
+       "bei": "Smoothie",
+       "laut": 0.8
+      }
+     ],
+     "begriff": [
+      {
+       "text": "= Verschlüsselung",
+       "bei": "Smoothie"
+      }
+     ]
+    },
+    {
+     "bild": "banane",
+     "wer": "viktor",
+     "text": "Mixen: leicht. Die Banane wieder rausholen: viel Spass.",
+     "vorlauf": 0.2,
+     "nachlauf": 0.5,
+     "betont": [
+      "Mixen",
+      "rausholen",
+      "viel",
+      "Spass"
+     ],
+     "klang": [
+      {
+       "art": "mixen",
+       "bei": 0,
+       "laut": 0.55
+      }
+     ],
+     "begriff": [
+      {
+       "text": "z. B. RSA, elliptische Kurven",
+       "bei": "Die"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Die Kühlhalle",
+   "raum": "kuehl",
+   "einstellungen": [
+    {
+     "bild": "warum",
+     "wer": "nico",
+     "text": "Und warum klaut er ihn dann?",
+     "vorlauf": 0.25,
+     "nachlauf": 0.12,
+     "betont": [
+      "warum"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      }
+     ]
+    },
+    {
+     "bild": "halle",
+     "wer": "viktor",
+     "text": "Er friert ihn ein. Und wartet.",
+     "vorlauf": 0.35,
+     "nachlauf": 1.0,
+     "betont": [
+      "friert",
+      "wartet"
+     ],
+     "klang": [
+      {
+       "art": "frost",
+       "bei": 0.05,
+       "laut": 0.7
+      },
+      {
+       "art": "flug",
+       "bei": "Und",
+       "laut": 0.6
+      }
+     ]
+    },
+    {
+     "bild": "worauf",
+     "wer": "nico",
+     "text": "Worauf?",
+     "vorlauf": 0.15,
+     "nachlauf": 0.2,
+     "betont": [
+      "Worauf"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Die Maschine",
+   "raum": "labor",
+   "einstellungen": [
+    {
+     "bild": "quanten",
+     "wer": "viktor",
+     "text": "Auf den Quantencomputer. Der schmeckt jede Zutat raus.",
+     "vorlauf": 0.45,
+     "nachlauf": 0.55,
+     "betont": [
+      "Quantencomputer",
+      "jede",
+      "Zutat"
+     ],
+     "klang": [
+      {
+       "art": "wumms",
+       "bei": 0.05,
+       "laut": 0.7
+      },
+      {
+       "art": "schlurf",
+       "bei": "Der",
+       "laut": 0.6
+      },
+      {
+       "art": "ding",
+       "bei": "jede",
+       "laut": 0.8
+      },
+      {
+       "art": "ding",
+       "bei": "Zutat",
+       "laut": 0.8
+      }
+     ],
+     "begriff": [
+      {
+       "text": "Shor-Algorithmus, 1994",
+       "bei": "Der"
+      }
+     ]
+    },
+    {
+     "bild": "scifi",
+     "wer": "nico",
+     "text": "Das ist doch Science-Fiction!",
+     "vorlauf": 0.15,
+     "nachlauf": 0.12,
+     "betont": [
+      "Science-Fiction"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      }
+     ],
+     "sprich": "Das ist doch Saiens-Fiktschn!"
+    },
+    {
+     "bild": "ki",
+     "wer": "viktor",
+     "text": "Noch. Aber eine KI hat im alten Rezept schon Schwächen gefunden.",
+     "vorlauf": 0.25,
+     "nachlauf": 0.35,
+     "betont": [
+      "Noch",
+      "KI",
+      "Schwächen"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      },
+      {
+       "art": "ding",
+       "bei": "Schwächen",
+       "laut": 0.9
+      }
+     ],
+     "quelle": "Cloudflare, 11.12.2026"
+    }
+   ]
+  },
+  {
+   "name": "Die Sammler",
+   "raum": "kuehl",
+   "einstellungen": [
+    {
+     "bild": "marsch",
+     "wer": "viktor",
+     "text": "Und die NSA warnt: Gesammelt wird schon jetzt.",
+     "vorlauf": 0.25,
+     "nachlauf": 0.5,
+     "betont": [
+      "NSA",
+      "schon",
+      "jetzt"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      },
+      {
+       "art": "marsch",
+       "bei": 0,
+       "laut": 0.6
+      }
+     ],
+     "sprich": "Und die N S A warnt: Gesammelt wird schon jetzt.",
+     "quelle": "NSA, 2.12.2026, zitiert nach Breaking Defense"
+    }
+   ]
+  },
+  {
+   "name": "Das neue Rezept",
+   "raum": "labor",
+   "einstellungen": [
+    {
+     "bild": "wasmach",
+     "wer": "nico",
+     "text": "Und was mache ich?",
+     "vorlauf": 0.15,
+     "nachlauf": 0.12,
+     "betont": [
+      "ich"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      }
+     ]
+    },
+    {
+     "bild": "neu",
+     "wer": "viktor",
+     "text": "Neues Rezept. Das schmeckt selbst er nicht raus. Kommt per Update.",
+     "vorlauf": 0.3,
+     "nachlauf": 0.35,
+     "betont": [
+      "Neues",
+      "Rezept",
+      "nicht",
+      "Update"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      },
+      {
+       "art": "schlurf",
+       "bei": "Das",
+       "laut": 0.3
+      },
+      {
+       "art": "kaputt",
+       "bei": "nicht",
+       "laut": 0.7
+      },
+      {
+       "art": "pop",
+       "bei": "Update",
+       "laut": 1.0
+      }
+     ],
+     "quelle": "NIST FIPS 203, nach heutigem Wissen sicher",
+     "begriff": [
+      {
+       "text": "ML-KEM, seit 2024 Standard",
+       "bei": "Neues",
+       "bis": "Kommt"
+      }
+     ]
+    },
+    {
+     "bild": "klick",
+     "wer": "nico",
+     "text": "Das ich immer wegklicke?",
+     "vorlauf": 0.15,
+     "nachlauf": 0.12,
+     "betont": [
+      "immer",
+      "wegklicke"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      },
+      {
+       "art": "tipp",
+       "bei": "wegklicke",
+       "laut": 0.8
+      }
+     ]
+    },
+    {
+     "bild": "genau",
+     "wer": "viktor",
+     "text": "Genau das.",
+     "vorlauf": 0.45,
+     "nachlauf": 0.6,
+     "betont": [
+      "Genau"
+     ],
+     "klang": [
+      {
+       "art": "schluck",
+       "nach": "das",
+       "plus": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zehn Jahre später",
+   "raum": "kuehl",
+   "einstellungen": [
+    {
+     "bild": "zehn",
+     "wer": "viktor",
+     "text": "Zehn Jahre gewartet.",
+     "vorlauf": 0.9,
+     "nachlauf": 0.35,
+     "betont": [
+      "Zehn",
+      "Jahre"
+     ],
+     "klang": [
+      {
+       "art": "frost",
+       "bei": 0,
+       "laut": 0.6
+      },
+      {
+       "art": "rattern",
+       "bei": "gewartet",
+       "laut": 0.6
+      }
+     ],
+     "begriff": [
+      {
+       "text": "10 JAHRE SPÄTER",
+       "bei": 0,
+       "gross": true
+      }
+     ]
+    },
+    {
+     "bild": "zettel",
+     "wer": "viktor",
+     "text": "Für: Bin in fünf Minuten da.",
+     "vorlauf": 0.6,
+     "nachlauf": 0.45,
+     "betont": [
+      "fünf",
+      "Minuten"
+     ],
+     "klang": [
+      {
+       "art": "tusch",
+       "bei": 0,
+       "laut": 0.6
+      },
+      {
+       "art": "pop",
+       "bei": "Bin",
+       "laut": 0.5
+      }
+     ],
+     "sprich": "Für... Bin in fünf Minuten da!",
+     "seed": 1,
+     "untertitel_bis": "Bin"
+    },
+    {
+     "bild": "gelogen",
+     "wer": "nico",
+     "text": "War gelogen.",
+     "vorlauf": 0.35,
+     "nachlauf": 1.9,
+     "betont": [
+      "gelogen"
+     ],
+     "klang": [
+      {
+       "art": "zisch",
+       "bei": -0.12
+      },
+      {
+       "art": "plumps",
+       "nach": "gelogen",
+       "plus": 1.32,
+       "laut": 1.0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "titel": "Der Beweis, den kein Mensch gefunden hat",
+ "thema": "Die Vermutung von Birch und Swinnerton-Dyer: was elliptische Kurven sind und was die KI bewiesen hat.",
+ "art": "kino",
+ "kulissen": "szenen_kurve",
+ "sprache": "de",
+ "format": "hochkant",
+ "fps": 24,
+ "auswahl": 6,
+ "titelbild": 0,
+ "szenen": [
+  {
+   "name": "Haken",
+   "einstellungen": [
+    {
+     "bild": "geld",
+     "wer": "sie",
+     "text": "Eine Million Dollar für einen einzigen Beweis.",
+     "vorlauf": 0.06,
+     "nachlauf": 0.162,
+     "klang": [
+      {
+       "art": "wumms",
+       "bei": 0.02,
+       "laut": 0.8
+      }
+     ]
+    },
+    {
+     "bild": "sechzig",
+     "wer": "sie",
+     "text": "Sechzig Jahre lang hat ihn niemand gefunden.",
+     "vorlauf": 0.0441,
+     "nachlauf": 0.3622,
+     "klang": [
+      {
+       "art": "schnapp",
+       "bei": 1.224,
+       "laut": 0.8
+      }
+     ]
+    },
+    {
+     "bild": "mensch",
+     "wer": "sie",
+     "text": "Am 19. Dezember kam er. Nicht von einem Menschen.",
+     "vorlauf": 0.4561,
+     "nachlauf": 0.0922,
+     "sprich": "Am neunzehnten Dezember kam er. Nicht von einem Menschen.",
+     "betont": [
+      "Nicht"
+     ],
+     "quelle": "OpenAI, 19.12.2026",
+     "klang": [
+      {
+       "art": "tief",
+       "bei": 2.076,
+       "laut": 0.8
+      }
+     ]
+    }
+   ],
+   "raum": "himmel"
+  },
+  {
+   "name": "Dreieck",
+   "einstellungen": [
+    {
+     "bild": "dreieck",
+     "wer": "sie",
+     "text": "Ein Dreieck mit Fläche sechs? Drei, vier, fünf. Leicht.",
+     "vorlauf": 0.2014,
+     "nachlauf": 0.1126,
+     "klang": [
+      {
+       "art": "tick",
+       "bei": 1.846,
+       "laut": 0.6
+      },
+      {
+       "art": "tick",
+       "bei": 2.26,
+       "laut": 0.6
+      },
+      {
+       "art": "tick",
+       "bei": 2.881,
+       "laut": 0.6
+      },
+      {
+       "art": "ding",
+       "bei": 3.295,
+       "laut": 0.5
+      }
+     ]
+    },
+    {
+     "bild": "eins",
+     "wer": "sie",
+     "text": "Fläche eins? Unmöglich.",
+     "vorlauf": 0.2385,
+     "nachlauf": 0.1848,
+     "klang": [
+      {
+       "art": "kaputt",
+       "bei": 1.239,
+       "laut": 0.8
+      }
+     ],
+     "quelle": "bewiesen von Pierre de Fermat, 17. Jahrhundert"
+    },
+    {
+     "bild": "gross",
+     "wer": "sie",
+     "text": "Fläche 157? Geht. Mit diesen Seiten.",
+     "vorlauf": 0.0717,
+     "nachlauf": 0.9156,
+     "sprich": "Fläche hundertsiebenundfünfzig? Geht. Mit diesen Seiten.",
+     "quelle": "Lösung von Don Zagier, nachgerechnet",
+     "klang": [
+      {
+       "art": "wumms",
+       "bei": 2.052,
+       "laut": 0.8
+      },
+      {
+       "art": "wumms",
+       "bei": 2.466,
+       "laut": 0.8
+      },
+      {
+       "art": "wumms",
+       "bei": 2.879,
+       "laut": 1.0
+      }
+     ]
+    }
+   ],
+   "raum": "himmel"
+  },
+  {
+   "name": "Kurve",
+   "einstellungen": [
+    {
+     "bild": "formt",
+     "wer": "sie",
+     "text": "Woher weiss man, ob es geht? Mit einer elliptischen Kurve.",
+     "vorlauf": 0.1875,
+     "nachlauf": 0.1972,
+     "betont": [
+      "elliptischen",
+      "Kurve"
+     ],
+     "klang": [
+      {
+       "art": "ding",
+       "bei": 2.068,
+       "laut": 0.22
+      }
+     ],
+     "begriff": [
+      {
+       "bei": "elliptischen",
+       "text": "Elliptische Kurve"
+      }
+     ]
+    },
+    {
+     "bild": "punkt",
+     "wer": "sie",
+     "text": "Jedes Dreieck ist ein Punkt darauf.",
+     "vorlauf": 0.1517,
+     "nachlauf": 0.3286,
+     "klang": [
+      {
+       "art": "ding",
+       "bei": 0.845,
+       "laut": 0.7
+      }
+     ],
+     "begriff": [
+      {
+       "bei": 0,
+       "text": "Elliptische Kurve"
+      }
+     ]
+    }
+   ],
+   "raum": "himmel"
+  },
+  {
+   "name": "Muster",
+   "einstellungen": [
+    {
+     "bild": "zaehlen",
+     "wer": "sie",
+     "text": "In den Sechzigern finden Birch und Swinnerton-Dyer ein Muster.",
+     "vorlauf": 0.3043,
+     "nachlauf": 0.13,
+     "klang": [],
+     "sprich": "In den Sechzigern finden Börtsch und Swinnerton-Dyer ein Muster."
+    },
+    {
+     "bild": "flach",
+     "wer": "sie",
+     "text": "Flache Linie: keine Lösung. Steigt sie: unendlich viele.",
+     "vorlauf": 0.2289,
+     "nachlauf": 0.3711,
+     "klang": [
+      {
+       "art": "pop",
+       "bei": 2.049,
+       "laut": 0.5
+      }
+     ],
+     "begriff": [
+      {
+       "bei": 0.1,
+       "text": "Vermutung von\\NBirch und Swinnerton-Dyer"
+      }
+     ]
+    },
+    {
+     "bild": "keiner",
+     "wer": "sie",
+     "text": "Beweisen kann es keiner.",
+     "vorlauf": 0.0604,
+     "nachlauf": 0.4693,
+     "klang": [
+      {
+       "art": "strom_aus",
+       "bei": 0.82,
+       "laut": 0.7
+      }
+     ],
+     "begriff": [
+      {
+       "bei": 0,
+       "text": "Vermutung von\\NBirch und Swinnerton-Dyer"
+      }
+     ]
+    }
+   ],
+   "raum": "himmel"
+  },
+  {
+   "name": "Beweis",
+   "einstellungen": [
+    {
+     "bild": "turm",
+     "wer": "sie",
+     "text": "Dann stellt OpenAI 896 Seiten ins Netz.",
+     "vorlauf": 0.1227,
+     "nachlauf": 0.3526,
+     "sprich": "Dann stellt Open A I achthundertsechsundneunzig Seiten ins Netz.",
+     "quelle": "OpenAI, 19.12.2026",
+     "klang": [
+      {
+       "art": "wumms",
+       "bei": 1.223,
+       "laut": 1.0
+      }
+     ]
+    },
+    {
+     "bild": "mit",
+     "wer": "sie",
+     "text": "Ein Forscher am MIT lässt den Beweis nachts vom Computer prüfen. Er stimmt.",
+     "vorlauf": 0.0571,
+     "nachlauf": 0.0459,
+     "quelle": "Andrew Sutherland, MIT / Scientific American, 20.12.2026",
+     "klang": [
+      {
+       "art": "ding",
+       "bei": 3.721,
+       "laut": 0.8
+      }
+     ],
+     "sprich": "Ein Forscher am M I T lässt den Beweis nachts vom Computer prüfen. Er stimmt."
+    }
+   ],
+   "raum": "himmel"
+  },
+  {
+   "name": "Angst",
+   "einstellungen": [
+    {
+     "bild": "tuer",
+     "wer": "sie",
+     "text": "Ein Mathematiker hatte gewarnt: Wir sind von der Spitze unseres Fachs ausgeschlossen.",
+     "vorlauf": 0.2604,
+     "nachlauf": 0.0773,
+     "quelle": "Steven Galbraith, Universität Auckland, 17.12.2026",
+     "klang": [
+      {
+       "art": "wumms",
+       "bei": 3.734,
+       "laut": 1.0
+      }
+     ]
+    },
+    {
+     "bild": "haelt",
+     "wer": "sie",
+     "text": "Auch dein Bitcoin hängt an so einer Kurve. Dieser Beweis knackt ihn nicht.",
+     "vorlauf": 0.171,
+     "nachlauf": 0.2823,
+     "quelle": "Scientific American, 20.12.2026",
+     "klang": [
+      {
+       "art": "pop",
+       "bei": 0.395,
+       "laut": 0.6
+      },
+      {
+       "art": "ding",
+       "bei": 2.878,
+       "laut": 0.4
+      }
+     ]
+    },
+    {
+     "bild": "nsa",
+     "wer": "sie",
+     "text": "Aber die NSA will weg von diesen Kurven. Laut Berichten, weil KI etwas gefunden hat. Veröffentlicht ist es nicht.",
+     "vorlauf": 0.2282,
+     "nachlauf": 0.2051,
+     "quelle": "Scientific American, 20.12.2026",
+     "klang": [
+      {
+       "art": "tief",
+       "bei": 0.825,
+       "laut": 0.6
+      },
+      {
+       "art": "kaputt",
+       "bei": 4.135,
+       "laut": 0.7
+      },
+      {
+       "art": "wumms",
+       "bei": 4.963,
+       "laut": 0.7
+      }
+     ],
+     "sprich": "Aber die N S A will weg von diesen Kurven. Laut Berichten, weil K I etwas gefunden hat. Veröffentlicht ist es nicht."
+    }
+   ],
+   "raum": "himmel"
+  },
+  {
+   "name": "Pointe",
+   "einstellungen": [
+    {
+     "bild": "seite",
+     "wer": "sie",
+     "text": "Die Million gibt es erst, wenn Menschen den Beweis verstehen.",
+     "vorlauf": 0.3709,
+     "nachlauf": 1.9914,
+     "quelle": "Regeln des Clay-Instituts",
+     "klang": [
+      {
+       "art": "pop",
+       "bei": 3.72,
+       "laut": 0.7
+      }
+     ]
+    }
+   ],
+   "raum": "himmel"
+  }
+ ],
+ "kasten": "1C0C34"
+}
